@@ -27,6 +27,15 @@ the backend to Rust, using AI coding tools for much of the rewrite.
 
 Rust, Python, JavaScript
 
+### [wimbledon-momentum](https://github.com/CarolineZOU/wimbledon-momentum)
+
+Does winning a point in tennis help you win the next one? I compared 31 matches from
+Wimbledon 2023 with simulated ones that take the serve into account, and found no clear
+evidence that it does. My team's 2024 contest paper concluded that momentum is not random.
+The README explains why my answer changed.
+
+Python, NumPy, pandas, scikit-learn, pytest
+
 ### [Thesis](https://github.com/CarolineZOU/Thesis)
 
 Papers and code from my undergraduate years, 2024–2026.
