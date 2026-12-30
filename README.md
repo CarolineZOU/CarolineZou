@@ -36,6 +36,15 @@ The README explains why my answer changed.
 
 Python, NumPy, pandas, scikit-learn, pytest
 
+### [ready-meals-game-theory](https://github.com/CarolineZOU/ready-meals-game-theory)
+
+A game-theory model of China's ready-meal market, where buyers, regulators and makers keep
+reacting to each other. I rebuilt it from an undergraduate course paper and found a sign
+error in the paper's algebra. With that fixed, fines alone don't keep regulators strict and
+makers upgrading. The inputs are assumed values, not market data.
+
+Python, NumPy, SciPy, pytest
+
 ### [Thesis](https://github.com/CarolineZOU/Thesis)
 
 Papers and code from my undergraduate years, 2024–2026.
