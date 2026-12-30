@@ -18,6 +18,15 @@ tomorrow will be like today.
 
 Python, PyTorch, scikit-learn, pytest
 
+### [ShowMeTheStock](https://github.com/CarolineZOU/ShowMeTheStock)
+
+A dashboard for China A-shares that runs on my own computer. It covers macro indicators,
+sector moves, factor formulas, a trade ledger and a stock screen. Python jobs fetch and
+score the data, and a Rust server serves the pages. I first built it in Python, then moved
+the backend to Rust, using AI coding tools for much of the rewrite.
+
+Rust, Python, JavaScript
+
 ### [Thesis](https://github.com/CarolineZOU/Thesis)
 
 Papers and code from my undergraduate years, 2024–2026.
